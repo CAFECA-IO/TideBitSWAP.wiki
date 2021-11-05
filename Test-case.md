@@ -40,7 +40,7 @@
 - after approve token used by tibitswap contract then click swap
 - click confirm on metamask
 
-## User 1 take liquidity
+## User 4 take liquidity
 - Go to earn page by click Earn button
 - click pool tile will show liquidity button
 - on click liquidity button will open liquidity transaction pannel
