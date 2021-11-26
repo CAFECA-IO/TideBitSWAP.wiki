@@ -1,9 +1,9 @@
 ## API List
 1. [Candle Stick Data](#1-candle-stick-data)
 2. [Fixed Direction Data](#2-fixed-direction-data)
-3. [Volume 24hr](#2-volume-24hr)
-4. [Search Token](#2-search-token)
-5. [Token List](#2-token-list)
+3. [Volume 24hr](#3-volume-24hr)
+4. [Search Token](#4-search-token)
+5. [Token List](#5-token-list)
 
 ### 統一 Response 格式
 
