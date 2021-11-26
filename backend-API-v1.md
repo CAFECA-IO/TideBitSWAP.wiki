@@ -20,7 +20,7 @@
 ### 4. Search Token
 
 ```
-PATH: GET /api/v1/explorer/searchToken/{tokenAddress}
+PATH: GET /api/v1/chainId/{chainId}/explorer/searchToken/{tokenAddress}
 ```
 
 #### Request Format
@@ -69,7 +69,7 @@ BODY:
 ### 5. Token List
 
 ```
-PATH: GET /api/v1/explorer/tokenList
+PATH: GET /api/v1/chainId/{chainId}/explorer/tokenList
 ```
 
 #### Request Format
