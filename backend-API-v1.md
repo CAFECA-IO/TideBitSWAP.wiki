@@ -62,7 +62,6 @@ BODY:
         "decimals": 18,
         "totalSupply": "4241770786477413326",
         "priceToEth": "",
-        "inPoolAmount": "",
         "timestamp": 0
     }
 }
@@ -114,7 +113,6 @@ BODY:
       "decimals": 18,
       "totalSupply": "2500000000002500000000125525000000000000000000000",
       "priceToEth": "",
-      "inPoolAmount": "",
       "timestamp": 0
     },
   ]
