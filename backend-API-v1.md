@@ -1,13 +1,13 @@
 ## API List
 1. [Candle Stick Data](#1-candle-stick-data)
-2. [Fixed Direction Data](#2-fixed-direction-data)
+2. [TVL History](#2-tvl-history)
 3. [Volume 24hr](#3-volume-24hr)
 4. [Search Token](#4-search-token)
 5. [Token List](#5-token-list)
 6. [Pool List](#6-pool-list)
 7. [Search Pool](#7-search-pool)
 8. [Pool Detail](#8-pool-detail)
-9. [History](#9-history)
+9. [Address Transaction History](#9-address-transaction-history)
 
 ### 統一 Response 格式
 
@@ -103,10 +103,10 @@ BODY:
 }
 ```
 
-### 2. Fixed Direction Data
+### 2. TVL History
 
 ```
-PATH: GET /api/v1/chainId/:chainId/explorer/fixedDirectionData
+PATH: GET /api/v1/chainId/:chainId/explorer/tvlHistory
 ```
 
 #### Request Format
@@ -138,7 +138,7 @@ BODY:
     "powerby": "TideBitSwap api 0.9.0",
     "success": true,
     "code": "00000000",
-    "message": "Fixed Direction Data",
+    "message": "TVL History",
     "payload": [
         {
             "date": "15",
@@ -479,10 +479,10 @@ BODY:
 }
 ```
 
-### 9. History
+### 9. Address Transaction History
 
 ```
-PATH: GET /api/v1/chainId/{chainId}/explorer/history/:myAddress
+PATH: GET /api/v1/chainId/{chainId}/explorer/addrTransHistory/:myAddress
 ```
 
 #### Request Format
@@ -514,7 +514,7 @@ BODY:
     "powerby": "TideWallet API v1.0.0",
     "success": true,
     "code": "00000000",
-    "message": "Address History",
+    "message": "Address Transaction History",
     "payload": [
         {
             "id": 1,
