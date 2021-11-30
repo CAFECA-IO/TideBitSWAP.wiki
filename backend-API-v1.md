@@ -1,5 +1,5 @@
 ## API List
-1. [Candle Stick Data](#1-candle-stick-data)
+1. [Price Data](#1-price-data)
 2. [TVL History](#2-tvl-history)
 3. [Volume 24hr](#3-volume-24hr)
 4. [Search Token](#4-search-token)
@@ -24,7 +24,7 @@
 ### 1. Candle Stick Data
 
 ```
-PATH: GET /api/v1/chainId/:chainId/explorer/candleStickData 
+PATH: GET /api/v1/chainId/:chainId/explorer/priceData/:tokenAddress 
 ```
 
 #### Request Format
@@ -57,49 +57,26 @@ BODY:
     "success": true,
     "code": "00000000",
     "message": "Candle Stick Data",
-    "payload": {
-      "series": [
+    "payload": [
         {
-          "data": [
-            {
-              "x": "2021-11-28T21:20:38.343Z",
-              "y": [
-                "6562.53",
-                "7713.2",
-                "6169.78",
-                "6414.45"
-              ]
-            },
-            {
-              "x": "2021-11-28T21:50:38.343Z",
-              "y": [
-                "6414.45",
-                "6766.39",
-                "6108.32",
-                "7814.49"
-              ]
-            },
-          ]
-        }
-      ],
-      "options": {
-        "chart": {
-          "type": "candlestick",
-          "height": 350,
-          "toolbar": {
-            "show": false
-          }
+            "x": 1638150993503,
+            "y": [
+                "5464.93",
+                "5827.94",
+                "4241.06",
+                "6654.29"
+            ]
         },
-        "xaxis": {
-          "type": "datetime"
-        },
-        "yaxis": {
-          "tooltip": {
-            "enabled": true
-          }
+        {
+            "x": 1638152793503,
+            "y": [
+                "6654.29",
+                "7859.77",
+                "5794.99",
+                "7039.13"
+            ]
         }
-      }
-    }
+    ]
 }
 ```
 
@@ -141,11 +118,11 @@ BODY:
     "message": "TVL History",
     "payload": [
         {
-            "date": "15",
+            "date": 1634227200000,
             "value": "75.50"
         },
         {
-            "date": "16",
+            "date": 1634313600000,
             "value": "74.86"
         }
     ]
@@ -191,11 +168,11 @@ BODY:
     "message": "Volume 24hr",
     "payload": [
         {
-            "date": "15",
+            "date": 1634227200000,
             "value": "75.50"
         },
         {
-            "date": "16",
+            "date": 1634313600000,
             "value": "74.86"
         }
     ]
