@@ -8,6 +8,9 @@
 7. [Search Pool](#7-search-pool)
 8. [Pool Detail](#8-pool-detail)
 9. [Address Transaction History](#9-address-transaction-history)
+10. [Token Detail](#10-token-detail)
+11. [Crypto Rate](#11-crypto-rate)
+12. [Fiat Rate](#12-fiat-rate)
 
 ### 統一 Response 格式
 
@@ -21,7 +24,7 @@
 }
 ```
 
-### 1. Candle Stick Data
+### 1. Price Data
 
 ```
 PATH: GET /api/v1/chainId/:chainId/explorer/priceData/:tokenAddress 
@@ -56,7 +59,7 @@ BODY:
     "powerby": "TideBitSwap api 0.9.0",
     "success": true,
     "code": "00000000",
-    "message": "Candle Stick Data",
+    "message": "Price Data",
     "payload": [
         {
             "x": 1638150993503,
@@ -324,16 +327,8 @@ BODY:
             "token1Contract": "0xb97fc2e31b5c9f6901a0daded776a05409feb3df",
             "reserve0": "420090909090909091000",
             "reserve1": "437476317655020223996",
-            "volume": {
-                "value": "5.30m",
-                "change": "+0.96"
-            },
-            "tvl": {
-                "value": "9.57m",
-                "change": "-0.54"
-            },
-            "irr": "3",
-            "interest24": "3.37m"
+            "decimals": 18,
+            "totalSupply": "530725760680039093730"
         }
     ]
 }
@@ -377,26 +372,16 @@ BODY:
   "powerby": "TideWallet API v1.0.0",
   "success": true,
   "code": "00000000",
-  "message": "Pool List",
-  "payload": [
-        {
-            "poolContract": "0x63D11c6d79D7FB7cf611b0B142e057a00D7D19E7",
-            "token0Contract": "0x786c7cf5d05d8f7792180c1f40e7f79aa10300f6",
-            "token1Contract": "0xb97fc2e31b5c9f6901a0daded776a05409feb3df",
-            "reserve0": "420090909090909091000",
-            "reserve1": "437476317655020223996",
-            "volume": {
-                "value": "5.30m",
-                "change": "+0.96"
-            },
-            "tvl": {
-                "value": "9.57m",
-                "change": "-0.54"
-            },
-            "irr": "3",
-            "interest24": "3.37m"
-        }
-    ]
+  "message": "Search Pool",
+  "payload":{
+        "poolContract": "0x63D11c6d79D7FB7cf611b0B142e057a00D7D19E7",
+        "token0Contract": "0x786c7cf5d05d8f7792180c1f40e7f79aa10300f6",
+        "token1Contract": "0xb97fc2e31b5c9f6901a0daded776a05409feb3df",
+        "reserve0": "420090909090909091000",
+        "reserve1": "437476317655020223996",
+        "decimals": 18,
+        "totalSupply": "530725760680039093730"
+    }
 }
 ```
 
@@ -437,11 +422,6 @@ BODY:
     "code": "00000000",
     "message": "Pool Detail",
     "payload": {
-        "poolContract": "0x63D11c6d79D7FB7cf611b0B142e057a00D7D19E7",
-        "token0Contract": "0x786c7cf5d05d8f7792180c1f40e7f79aa10300f6",
-        "token1Contract": "0xb97fc2e31b5c9f6901a0daded776a05409feb3df",
-        "reserve0": "420090909090909091000",
-        "reserve1": "437476317655020223996",
         "volume": {
             "value": "5.30m",
             "change": "+0.96"
@@ -505,6 +485,164 @@ BODY:
             "token1AmountIn": "0",
             "token1AmountOut": "10635785359615621360",
             "timestamp": "1638176626"
+        }
+    ]
+}
+```
+
+### 10. Token Detail
+
+```
+PATH: GET /api/v1/chainId/{chainId}/explorer/tokenDetail/:tokenAddress
+```
+
+#### Request Format
+
+HEADERS:
+
+```
+(none)
+```
+
+BODY:
+
+```
+(empty)
+```
+
+#### Response Format
+
+HEADERS:
+
+```
+(none)
+```
+
+BODY:
+
+```json
+{
+    "powerby": "TideWallet API v1.0.0",
+    "success": true,
+    "code": "00000000",
+    "message": "Token Detail",
+    "payload": {
+        "price": {
+            "value": "2.46m",
+            "change": "+0.61"
+        },
+        "volume": {
+            "value": "5.30m",
+            "change": "+0.96"
+        },
+    }
+}
+```
+
+### 11. Crypto Rate
+
+```
+PATH: GET /api/v1/rate/crypto/chainId/:chainId
+```
+
+#### Request Format
+
+HEADERS:
+
+```
+(none)
+```
+
+BODY:
+
+```
+(empty)
+```
+
+#### Response Format
+
+HEADERS:
+
+```
+(none)
+```
+
+BODY:
+
+```json
+{
+    "powerby": "TideWallet API v1.0.0",
+    "success": true,
+    "code": "00000000",
+    "message": "Token Detail",
+    "payload": {
+        "name": "ETH",
+        "rate": "4678.229083048072"
+    }
+}
+```
+
+### 12. Fiat Rate
+
+
+```
+PATH: GET /api/v1/rate/fiat
+```
+
+#### Request Format
+
+HEADERS:
+
+```
+(none)
+```
+
+BODY:
+
+```
+(empty)
+```
+
+#### Response Format
+
+HEADERS:
+
+```
+(none)
+```
+
+BODY:
+
+```json
+{
+    "powerby": "TideWallet API v1.0.0",
+    "success": true,
+    "code": "00000000",
+    "message": "Token Detail",
+    "payload": [
+        {
+            "name": "USD",
+            "rate": "1"
+        },
+        {
+            "name": "CNY",
+            "rate": "0.15649972880130175375"
+        },
+        {
+            "name": "TWD",
+            "rate": "0.0361598264328331224"
+        },
+        {
+            "name": "HKD",
+            "rate": "0.1273549086964382571"
+        },
+        {
+            "name": "JPY",
+            "rate": "0.00876152594467546556"
+        },
+        {
+            "name": "EUR",
+            "rate": "1.12746338817573675646"
         }
     ]
 }
