@@ -574,7 +574,7 @@ BODY:
     "powerby": "TideWallet API v1.0.0",
     "success": true,
     "code": "00000000",
-    "message": "Token Detail",
+    "message": "Crypto Currency Rate",
     "payload": {
         "name": "ETH",
         "rate": "4678.229083048072"
@@ -618,7 +618,7 @@ BODY:
     "powerby": "TideWallet API v1.0.0",
     "success": true,
     "code": "00000000",
-    "message": "Token Detail",
+    "message": "Fiat Rate",
     "payload": [
         {
             "name": "USD",
