@@ -477,7 +477,7 @@ BODY:
             "id": "3-0x2cb9929cdcf93bba5629fd627c911cdb3460d4d364ed3893b2eb626847719f26",
             "chainId": "3",
             "transactionHash": "0x2cb9929cdcf93bba5629fd627c911cdb3460d4d364ed3893b2eb626847719f26",
-            "type": 0,
+            "type": 0, ,  //[swap, add, remove]
             "callerAddress": "0xfc657daf7d901982a75ee4ecd4bdcf93bd767ca4",
             "poolContract": "0x3193f15c93b5b68ae0bac5946580fe2b863b3e77",
             "token0Contract": "0x5a31bfade25f9dd596bf8915d142e9a5673694bf",
