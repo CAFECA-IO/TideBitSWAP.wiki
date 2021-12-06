@@ -467,6 +467,7 @@ HEADERS:
 BODY:
 
 ```json
+if type === 0 (swap)
 {
     "powerby": "TideWallet API v1.0.0",
     "success": true,
@@ -477,16 +478,40 @@ BODY:
             "id": "3-0x2cb9929cdcf93bba5629fd627c911cdb3460d4d364ed3893b2eb626847719f26",
             "chainId": "3",
             "transactionHash": "0x2cb9929cdcf93bba5629fd627c911cdb3460d4d364ed3893b2eb626847719f26",
-            "type": 0, ,  //[swap, add, remove]
+            "type": 0,  //[swap, add, remove]
+            "callerAddress": "0xfc657daf7d901982a75ee4ecd4bdcf93bd767ca4",
+            "poolContract": "0x3193f15c93b5b68ae0bac5946580fe2b863b3e77",
+            "fromTokenContract": "0x5a31bfade25f9dd596bf8915d142e9a5673694bf",
+            "toTokenContract": "0xca917878c84b3e1850479bba83aef77c2cf649cb",
+            "amountIn": "1000000000000000000",
+            "amountOut": "23834840271461",
+            "share": "",
+            "timestamp": 1638437994
+        },
+    ]
+}
+
+if type === 1 (add) or 2 (remove)
+{
+    "powerby": "TideWallet API v1.0.0",
+    "success": true,
+    "code": "00000000",
+    "message": "Address Transaction History",
+    "payload": [
+        {
+            "id": "3-0x2cb9929cdcf93bba5629fd627c911cdb3460d4d364ed3893b2eb626847719f26",
+            "chainId": "3",
+            "transactionHash": "0x2cb9929cdcf93bba5629fd627c911cdb3460d4d364ed3893b2eb626847719f26",
+            "type": 1,  //[swap, add, remove]
             "callerAddress": "0xfc657daf7d901982a75ee4ecd4bdcf93bd767ca4",
             "poolContract": "0x3193f15c93b5b68ae0bac5946580fe2b863b3e77",
             "token0Contract": "0x5a31bfade25f9dd596bf8915d142e9a5673694bf",
             "token1Contract": "0xca917878c84b3e1850479bba83aef77c2cf649cb",
             "token0AmountIn": "1000000000000000000",
             "token0AmountOut": "0",
-            "token1AmountIn": "0",
-            "token1AmountOut": "23834840271461",
-            "share": "",
+            "token1AmountIn": "23834840271461",
+            "token1AmountOut": "0",
+            "share": "3456789",
             "timestamp": 1638437994
         },
     ]
