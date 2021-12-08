@@ -423,15 +423,15 @@ BODY:
     "message": "Pool Detail",
     "payload": {
         "volume": {
-            "value": "5.30m",
+            "value": "530631692",
             "change": "+0.96"
         },
         "tvl": {
-            "value": "9.57m",
+            "value": "915793368921",
             "change": "-0.54"
         },
         "irr": "3",
-        "interest24": "3.37m"
+        "interest24": "33679453"
     }
 }
 ```
@@ -556,11 +556,11 @@ BODY:
     "message": "Token Detail",
     "payload": {
         "price": {
-            "value": "2.46m",
+            "value": "2127583625",
             "change": "+0.61"
         },
         "volume": {
-            "value": "5.30m",
+            "value": "5268432688",
             "change": "+0.96"
         },
     }
