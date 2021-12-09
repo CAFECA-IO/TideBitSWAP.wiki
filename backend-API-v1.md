@@ -570,7 +570,7 @@ BODY:
 ### 11. Crypto Rate
 
 ```
-PATH: GET /api/v1/rate/crypto/chainId/:chainId
+PATH: GET /api/v1/rate/crypto
 ```
 
 #### Request Format
@@ -603,10 +603,12 @@ BODY:
     "success": true,
     "code": "00000000",
     "message": "Crypto Currency Rate",
-    "payload": {
-        "name": "ETH",
-        "rate": "4678.229083048072"
-    }
+    "payload": [
+        {
+            "name": "ETH",
+            "rate": "4678.229083048072"
+        }
+    ]
 }
 ```
 
