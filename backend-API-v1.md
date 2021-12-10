@@ -555,7 +555,7 @@ BODY:
     "code": "00000000",
     "message": "Token Detail",
     "payload": {
-        "price": {
+        "priceToEth": {
             "value": "2127583625",
             "change": "+0.61"
         },
