@@ -353,7 +353,8 @@ BODY:
 ```json
 {
     "token0Contract": "0x786c7cf5d05d8f7792180c1f40e7f79aa10300f6",
-    "token1Contract": "0xb97fc2e31b5c9f6901a0daded776a05409feb3df"
+    "token1Contract": "0xb97fc2e31b5c9f6901a0daded776a05409feb3df",
+    "create": true
 }
 ```
 
