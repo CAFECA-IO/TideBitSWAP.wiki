@@ -558,7 +558,7 @@ BODY:
     "success": true,
     "code": "00000000",
     "message": "Token Detail",
-    "payload": 
+    "payload": {
         "price": {
             "value": "774714.560416521",
             "change": "+0.0228090663654679536"
