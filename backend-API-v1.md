@@ -432,7 +432,8 @@ BODY:
             "change": "-0.54"
         },
         "irr": "3",
-        "interest24": "33679453"
+        "interest24": "33679453",
+        "fee24": "0"
     }
 }
 ```
@@ -555,19 +556,45 @@ BODY:
     "success": true,
     "code": "00000000",
     "message": "Token Detail",
-    "payload": {
+    "payload": 
         "price": {
-            "value": "0.04111428969167661811547387953653",
-            "change": "-0.0063998448168529528"
+            "value": "774714.560416521",
+            "change": "+0.0228090663654679536"
         },
         "priceToEth": {
-            "value": "0.00000944192111471599",
+            "value": "200",
             "change": "+0"
         },
         "volume": {
-            "value": "94419211.1471599",
-            "change": "+1"
+            "value": "0",
+            "change": "+0"
         },
+        "swap7Day": "10016.00177907508",
+        "fee24": "0",
+        "poolList": [
+            {
+                "poolContract": "0x2f4b1e263e9d69c1d62c94325299685ce9fed184",
+                "token0Contract": "0x8aecc307d324498be3fd149ab5d93179599eb721",
+                "token1Contract": "0xca917878c84b3e1850479bba83aef77c2cf649cb",
+                "reserve0": "1000000000000000",
+                "reserve1": "200000000000000000",
+                "decimals": 18,
+                "totalSupply": "14142135623730950"
+            },
+            {
+                "poolContract": "0x8b8e5b5242746528414db44b24899717177e7933",
+                "token0Contract": "0x8aecc307d324498be3fd149ab5d93179599eb721",
+                "token1Contract": "0xca081864a109d6bb6673f0d54998eecf3129bf75",
+                "reserve0": "202581617959839803",
+                "reserve1": "101292186288809092",
+                "decimals": 18,
+                "totalSupply": "143246993786282183"
+            }
+        ],
+        "tvl": {
+            "value": "4111632.35919679606",
+            "change": "+0.00488311279796070833"
+        }
     }
 }
 ```
