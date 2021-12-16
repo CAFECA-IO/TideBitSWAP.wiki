@@ -13,6 +13,7 @@
 12. [Fiat Rate](#12-fiat-rate)
 13. [Token Transaction History](#13-token-transaction-history)
 14. [Pool Transaction History](#14-pool-transaction-history)
+15. [Overview](#15-overview)
 
 ### 統一 Response 格式
 
@@ -427,10 +428,12 @@ BODY:
     "payload": {
         "volume": {
             "value": "530631692",
+            "value24hrBefore": "530631692"
             "change": "+0.96"
         },
         "tvl": {
             "value": "915793368921",
+            "value24hrBefore": "915793368921",
             "change": "-0.54"
         },
         "irr": "3",
@@ -873,5 +876,57 @@ if type === 1 (add) or 2 (remove)
             "timestamp": 1638437994
         },
     ]
+}
+```
+
+### 16. Overview
+
+```
+PATH: GET /api/v1/chainId/{chainId}/explorer/overview
+```
+
+#### Request Format
+
+HEADERS:
+
+```
+(none)
+```
+
+BODY:
+
+```
+(empty)
+```
+
+#### Response Format
+
+HEADERS:
+
+```
+(none)
+```
+
+BODY:
+
+```json
+{
+    "powerby": "TideWallet API v1.0.0",
+    "success": true,
+    "code": "00000000",
+    "message": "Overview",
+    "payload": {
+        "volume": {
+            "value": "322067",
+            "value24hrBefore": "530631692"
+            "change": "-0.99"
+        },
+        "tvl": {
+            "value": "44639490501189",
+            "value24hrBefore": "42199809912910",
+            "change": "0.57"
+        },
+        "fee24": "0"
+    }
 }
 ```
