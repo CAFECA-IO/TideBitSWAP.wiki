@@ -1,5 +1,5 @@
 ## API List
-1. [Price Data](#1-price-data)
+1. [Token Price Data](#1-token-price-data)
 2. [TVL History](#2-tvl-history)
 3. [Volume 24hr](#3-volume-24hr)
 4. [Search Token](#4-search-token)
@@ -14,6 +14,7 @@
 13. [Token Transaction History](#13-token-transaction-history)
 14. [Pool Transaction History](#14-pool-transaction-history)
 15. [Overview](#15-overview)
+16. [Pool Price Data](#16-pool-price-data)
 
 ### 統一 Response 格式
 
@@ -27,10 +28,12 @@
 }
 ```
 
-### 1. Price Data
+### 1. Token Price Data
 
 ```
-PATH: GET /api/v1/chainId/:chainId/explorer/priceData/:tokenAddress 
+PATH: GET /api/v1/chainId/:chainId/explorer/priceData/:tokenAddress //old
+
+PATH: GET /api/v1/chainId/:chainId/explorer/tokenPriceData/:tokenAddress
 ```
 
 #### Request Format
@@ -928,5 +931,64 @@ BODY:
         },
         "fee24": "0"
     }
+}
+```
+
+### 16. Pool Price Data
+
+```
+PATH: GET /api/v1/chainId/:chainId/explorer/poolPriceData/:poolContract
+```
+
+#### Request Format
+
+HEADERS:
+
+```
+(none)
+```
+
+BODY:
+
+```
+(empty)
+```
+
+#### Response Format
+
+HEADERS:
+
+```
+(none)
+```
+
+BODY:
+
+```json
+{
+    "powerby": "TideBitSwap api 0.9.0",
+    "success": true,
+    "code": "00000000",
+    "message": "Pool Price Data",
+    "payload": [
+        {
+            "x": 1638150993503,
+            "y": [
+                "5464.93",  // open
+                "5827.94",  // highest
+                "4241.06",  // lowest
+                "6654.29"   // close
+            ]
+        },
+        {
+            "x": 1638152793503,
+            "y": [
+                "6654.29",
+                "7859.77",
+                "5794.99",
+                "7039.13"
+            ]
+        }
+    ]
 }
 ```
