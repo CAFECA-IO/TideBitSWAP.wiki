@@ -441,7 +441,11 @@ BODY:
         },
         "irr": "3",
         "interest24": "33679453",
-        "fee24": "0"
+        "fee24": {
+            "value": "0",
+            "value24hrBefore": "0",
+            "change": "0"
+        },
     }
 }
 ```
@@ -578,7 +582,11 @@ BODY:
             "change": "+0"
         },
         "swap7Day": "10016.00177907508",
-        "fee24": "0",
+        "fee24": {
+            "value": "0",
+            "value24hrBefore": "0",
+            "change": "0"
+        },
         "poolList": [
             {
                 "poolContract": "0x2f4b1e263e9d69c1d62c94325299685ce9fed184",
@@ -929,7 +937,11 @@ BODY:
             "value24hrBefore": "42199809912910",
             "change": "0.57"
         },
-        "fee24": "0"
+        "fee24": {
+            "value": "0",
+            "value24hrBefore": "0",
+            "change": "0"
+        }
     }
 }
 ```
