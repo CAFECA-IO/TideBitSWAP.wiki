@@ -63,8 +63,8 @@
 |               | factoryIndex      | INTEGER       | false         |               |
 |               | decimals          | INTEGER       | false         |               |
 |               | totalSupply       | TEXT          | false         |               |
-|               | token0Contract    | TEXT          | false         |               |
-|               | token1Contract    | TEXT          | false         |               |
+|               | token0Contract    | TEXT          | false         |token.contract |
+|               | token1Contract    | TEXT          | false         |token.contract |
 |               | timestamp         | INTEGER       | false         |               |
 
 ## pool_detail_history
@@ -72,7 +72,7 @@
 | ------------- | ----------------- | ------------- | ------------- | ------------- | 
 | primary       | id                | INTEGER       | false         |               |
 |               | chainId           | TEXT          | false         |               |
-|               | contract          | TEXT          | false         |               |
+|               | contract          | TEXT          | false         | pool.contract |
 |               | timestamp         | INTEGER       | false         |               |
 |               | volumeValue       | TEXT          | true          |               |
 |               | volume24hrBefore  | TEXT          | true          |               |
@@ -90,7 +90,7 @@
 | ------------- | ----------------- | ------------- | ------------- | ------------- | 
 | primary       | id                | TEXT          | false         |               |
 |               | chainId           | TEXT          | false         |               |
-|               | contract          | TEXT          | false         |               |
+|               | contract          | TEXT          | false         | pool.contract |
 |               | transactionHash   | TEXT          | false         |               |
 |               | timestamp         | INTEGER       | false         |               |
 |               | token0Amount      | TEXT          | false         |               |
@@ -116,50 +116,50 @@
 |               | timestamp         | INTEGER       | false         |               |
 
 ## token_detail_history
-| Index         | Column Name       | Data Type     | Nullable      | Foreign Key   |
-| ------------- | ----------------- | ------------- | ------------- | ------------- | 
-| primary       | id                | INTEGER       | false         |               |
-|               | chainId           | TEXT          | false         |               |
-|               | contract          | TEXT          | false         |               |
-|               | timestamp         | INTEGER       | false         |               |
-|               | priceValue        | TEXT          | true          |               |
-|               | priceChange       | TEXT          | true          |               |
-|               | priceToEthValue   | TEXT          | true          |               |
-|               | priceToEthChange  | TEXT          | true          |               |
-|               | volumeValue       | TEXT          | true          |               |
-|               | volumeChange      | TEXT          | true          |               |
-|               | swap7Day          | TEXT          | true          |               |
-|               | fee24             | TEXT          | true          |               |
-|               | tvlValue          | TEXT          | true          |               |
-|               | tvlChange         | TEXT          | true          |               |
-|               | volumeToday       | TEXT          | true          |               |
+| Index         | Column Name       | Data Type     | Nullable      | Foreign Key    |
+| ------------- | ----------------- | ------------- | ------------- | -------------- | 
+| primary       | id                | INTEGER       | false         |                |
+|               | chainId           | TEXT          | false         | token.contract |
+|               | contract          | TEXT          | false         |                |
+|               | timestamp         | INTEGER       | false         |                |
+|               | priceValue        | TEXT          | true          |                |
+|               | priceChange       | TEXT          | true          |                |
+|               | priceToEthValue   | TEXT          | true          |                |
+|               | priceToEthChange  | TEXT          | true          |                |
+|               | volumeValue       | TEXT          | true          |                |
+|               | volumeChange      | TEXT          | true          |                |
+|               | swap7Day          | TEXT          | true          |                |
+|               | fee24             | TEXT          | true          |                |
+|               | tvlValue          | TEXT          | true          |                |
+|               | tvlChange         | TEXT          | true          |                |
+|               | volumeToday       | TEXT          | true          |                |
 
 ## token_price
-| Index         | Column Name       | Data Type     | Nullable      | Foreign Key   |
-| ------------- | ----------------- | ------------- | ------------- | ------------- | 
-| primary       | id                | INTEGER       | false         |               |
-|               | chainId           | TEXT          | false         |               |
-|               | contract          | TEXT          | false         |               |
-|               | priceToEth        | TEXT          | false         |               |
-|               | timestamp         | INTEGER       | false         |               |
+| Index         | Column Name       | Data Type     | Nullable      | Foreign Key    |
+| ------------- | ----------------- | ------------- | ------------- | -------------- | 
+| primary       | id                | INTEGER       | false         |                |
+|               | chainId           | TEXT          | false         |                |
+|               | contract          | TEXT          | false         | token.contract |
+|               | priceToEth        | TEXT          | false         |                |
+|               | timestamp         | INTEGER       | false         |                |
 
 ## transactionHistory
-| Index         | Column Name       | Data Type     | Nullable      | Foreign Key   |
-| ------------- | ----------------- | ------------- | ------------- | ------------- | 
-| primary       | id                | TEXT          | false         |               |
-|               | chainId           | TEXT          | false         |               |
-|               | transactionHash   | TEXT          | false         |               |
-|               | type              | INTEGER       | false         |               |
-|               | callerAddress     | TEXT          | false         |               |
-|               | poolContract      | TEXT          | false         |               |
-|               | token0Contract    | TEXT          | false         |               |
-|               | token1Contract    | TEXT          | false         |               |
-|               | token0AmountIn    | TEXT          | true          |               |
-|               | token0AmountOut   | TEXT          | true          |               |
-|               | token1AmountIn    | TEXT          | true          |               |
-|               | token1AmountOut   | TEXT          | true          |               |
-|               | share             | TEXT          | true          |               |
-|               | timestamp         | INTEGER       | false         |               |
+| Index         | Column Name       | Data Type     | Nullable      | Foreign Key    |
+| ------------- | ----------------- | ------------- | ------------- | -------------- | 
+| primary       | id                | TEXT          | false         |                |
+|               | chainId           | TEXT          | false         |                |
+|               | transactionHash   | TEXT          | false         |                |
+|               | type              | INTEGER       | false         |                |
+|               | callerAddress     | TEXT          | false         |                |
+|               | poolContract      | TEXT          | false         | pool.contract  |
+|               | token0Contract    | TEXT          | false         | token.contract |
+|               | token1Contract    | TEXT          | false         | token.contract |
+|               | token0AmountIn    | TEXT          | true          |                |
+|               | token0AmountOut   | TEXT          | true          |                |
+|               | token1AmountIn    | TEXT          | true          |                |
+|               | token1AmountOut   | TEXT          | true          |                |
+|               | share             | TEXT          | true          |                |
+|               | timestamp         | INTEGER       | false         |                |
 
 # History
 - v1.0.0 2021-12-21
