@@ -1,11 +1,19 @@
 # Tables
+- v1.0.3 2021-12-21
 | Table Name    | Version       |
 | ------------- | ------------- |
-| t1            | v1.0.7        |
-| t2            | v1.0.1        |
+| MyTable       | v1.0.3        |
+| YourTable     | v1.0.1        |
 
 ## MyTable
-| Index         | Table Name    | Data Type     | Nullable      |
-| ------------- | ------------- | ------------- | ------------- | 
-| t1            | v1.0.7        | string        | false         |
-| t2            | v1.0.1        | string        | false         |
+- v1.0.3 2021-12-21
+| Index         | Column Name   | Data Type     | Nullable      | Foreign Key   |
+| ------------- | ------------- | ------------- | ------------- | ------------- | 
+| primary       | id.           | string        | false         |               |
+| foreign       | ytid          | string        | false         | YourTable.id  |
+
+# History
+- v1.0.3 2021-12-21
+- v1.0.2 2021-12-21
+- v1.0.1 2021-12-21
+- v1.0.0 2021-12-21
