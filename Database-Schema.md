@@ -1,8 +1,10 @@
 # Tables 
 | Table Name    | Version       |
 | ------------- | ------------- |
-| MyTable       | v1.0.3        |
-| YourTable     | v1.0.1        |
+| block_timestamp       | v1.0.0        |
+| crypto_rate_to_usd     | v1.0.0        |
+| crypto_rate_to_usd     | v1.0.0        |
+| crypto_rate_to_usd     | v1.0.0        |
 
 ## MyTable
 | Index         | Column Name   | Data Type     | Nullable      | Foreign Key   |
