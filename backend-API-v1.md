@@ -15,6 +15,8 @@
 14. [Pool Transaction History](#14-pool-transaction-history)
 15. [Overview](#15-overview)
 16. [Pool Price Data](#16-pool-price-data)
+17. [Contract](#17-contract)
+
 
 ### 統一 Response 格式
 
@@ -1002,5 +1004,48 @@ BODY:
             ]
         }
     ]
+}
+```
+
+### 17. Contract
+
+```
+PATH: GET /api/v1/chainId/:chainId/contracts
+```
+
+#### Request Format
+
+HEADERS:
+
+```
+(none)
+```
+
+BODY:
+
+```
+(empty)
+```
+
+#### Response Format
+
+HEADERS:
+
+```
+(none)
+```
+
+BODY:
+
+```json
+{
+    "powerby": "TideBitSwap api 0.9.0",
+    "success": true,
+    "code": "00000000",
+    "message": "Contract",
+    "payload": {
+        "weth": "0xB1d331b30e2DE2202136e9d9131Dc5ddFfbE8E28",
+        "factory": "0xB1d331b30e2DE2202136e9d9131Dc5ddFfbE8E28"
+    }
 }
 ```
