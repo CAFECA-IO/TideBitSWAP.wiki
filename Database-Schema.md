@@ -86,15 +86,15 @@
 |               | volumeToday       | TEXT          | true          |               |
 
 ## pool_price
-| Index         | Column Name       | Data Type     | Nullable      | Foreign Key   |
-| ------------- | ----------------- | ------------- | ------------- | ------------- | 
-| primary       | id                | TEXT          | false         |               |
-|               | chainId           | TEXT          | false         |               |
-|               | contract          | TEXT          | false         | pool.contract |
-|               | transactionHash   | TEXT          | false         |               |
-|               | timestamp         | INTEGER       | false         |               |
-|               | token0Amount      | TEXT          | false         |               |
-|               | token1Amount      | TEXT          | false         |               |
+| Index         | Column Name       | Data Type     | Nullable      | Foreign Key                        |
+| ------------- | ----------------- | ------------- | ------------- | ---------------------------------- | 
+| primary       | id                | TEXT          | false         |                                    |
+|               | chainId           | TEXT          | false         |                                    |
+|               | contract          | TEXT          | false         | pool.contract                      |
+|               | transactionHash   | TEXT          | false         | transactionHistory.transactionHash |
+|               | timestamp         | INTEGER       | false         |                                    |
+|               | token0Amount      | TEXT          | false         |                                    |
+|               | token1Amount      | TEXT          | false         |                                    |
 
 ## sqlite_sequence
 | Index         | Column Name   | Data Type     | Nullable      | Foreign Key   |
