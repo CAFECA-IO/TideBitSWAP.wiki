@@ -15,10 +15,12 @@
 14. [Pool Transaction History](#14-pool-transaction-history)
 15. [Overview](#15-overview)
 16. [Pool Price Data](#16-pool-price-data)
-17. [Contract](#17-contract)
-18. [Token TVL History](#18-token-tvl-history)
-19. [Pool TVL History](#19-pool-tvl-history)
-20. [Pool Fee History](#20-pool-fee-history)
+17. [Pool Price Data Reciprocal](#17-pool-price-data-reciprocal)
+18. [Contract](#18-contract)
+19. [Token TVL History](#19-token-tvl-history)
+20. [Pool TVL History](#20-pool-tvl-history)
+21. [Pool Fee History](#21-pool-fee-history)
+
 
 ### 統一 Response 格式
 
@@ -1009,7 +1011,66 @@ BODY:
 }
 ```
 
-### 17. Contract
+### 17. Pool Price Data Reciprocal
+
+```
+PATH: GET /api/v1/chainId/:chainId/explorer/poolPriceData/:poolContract/r
+```
+
+#### Request Format
+
+HEADERS:
+
+```
+(none)
+```
+
+BODY:
+
+```
+(empty)
+```
+
+#### Response Format
+
+HEADERS:
+
+```
+(none)
+```
+
+BODY:
+
+```json
+{
+    "powerby": "TideBitSwap api 0.9.0",
+    "success": true,
+    "code": "00000000",
+    "message": "Pool Price Data Reciprocal",
+    "payload": [
+        {
+            "x": 1638150993503,
+            "y": [
+                "5464.93",  // open
+                "5827.94",  // highest
+                "4241.06",  // lowest
+                "6654.29"   // close
+            ]
+        },
+        {
+            "x": 1638152793503,
+            "y": [
+                "6654.29",
+                "7859.77",
+                "5794.99",
+                "7039.13"
+            ]
+        }
+    ]
+}
+```
+
+### 18. Contract
 
 ```
 PATH: GET /api/v1/chainId/:chainId/contracts
@@ -1052,7 +1113,7 @@ BODY:
 }
 ```
 
-### 18. Token TVL History
+### 19. Token TVL History
 
 ```
 PATH: GET /api/v1/chainId/:chainId/explorer/tokenTvlHistory/:tokenAddress
@@ -1101,7 +1162,7 @@ BODY:
 }
 ```
 
-### 19. Pool TVL History
+### 20. Pool TVL History
 
 ```
 PATH: GET /api/v1/chainId/:chainId/explorer/poolTvlHistory/:poolContract
@@ -1150,7 +1211,7 @@ BODY:
 }
 ```
 
-### 20. Pool Fee History
+### 21. Pool Fee History
 
 ```
 PATH: GET /api/v1/chainId/:chainId/explorer/poolFeeHistory/:poolContract
@@ -1198,4 +1259,3 @@ BODY:
     ]
 }
 ```
-
