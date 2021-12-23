@@ -890,7 +890,7 @@ if type === 1 (add) or 2 (remove)
 }
 ```
 
-### 16. Overview
+### 15. Overview
 
 ```
 PATH: GET /api/v1/chainId/{chainId}/explorer/overview
