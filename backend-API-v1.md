@@ -16,7 +16,9 @@
 15. [Overview](#15-overview)
 16. [Pool Price Data](#16-pool-price-data)
 17. [Contract](#17-contract)
-
+18. [Token TVL History](#18-token-tvl-history)
+19. [Pool TVL History](#19-pool-tvl-history)
+20. [Pool Fee History](#20-pool-fee-history)
 
 ### 統一 Response 格式
 
@@ -1049,3 +1051,151 @@ BODY:
     }
 }
 ```
+
+### 18. Token TVL History
+
+```
+PATH: GET /api/v1/chainId/:chainId/explorer/tokenTvlHistory/:tokenAddress
+```
+
+#### Request Format
+
+HEADERS:
+
+```
+(none)
+```
+
+BODY:
+
+```
+(empty)
+```
+
+#### Response Format
+
+HEADERS:
+
+```
+(none)
+```
+
+BODY:
+
+```json
+{
+    "powerby": "TideBitSwap api 0.9.0",
+    "success": true,
+    "code": "00000000",
+    "message": "Token Tvl History",
+    "payload": [
+        {
+            "date": 1634227200000,
+            "value": "75.50"
+        },
+        {
+            "date": 1634313600000,
+            "value": "74.86"
+        }
+    ]
+}
+```
+
+### 19. Pool TVL History
+
+```
+PATH: GET /api/v1/chainId/:chainId/explorer/poolTvlHistory/:poolContract
+```
+
+#### Request Format
+
+HEADERS:
+
+```
+(none)
+```
+
+BODY:
+
+```
+(empty)
+```
+
+#### Response Format
+
+HEADERS:
+
+```
+(none)
+```
+
+BODY:
+
+```json
+{
+    "powerby": "TideBitSwap api 0.9.0",
+    "success": true,
+    "code": "00000000",
+    "message": "Pool Tvl History",
+    "payload": [
+        {
+            "date": 1634227200000,
+            "value": "75.50"
+        },
+        {
+            "date": 1634313600000,
+            "value": "74.86"
+        }
+    ]
+}
+```
+
+### 20. Pool Fee History
+
+```
+PATH: GET /api/v1/chainId/:chainId/explorer/poolFeeHistory/:poolContract
+```
+
+#### Request Format
+
+HEADERS:
+
+```
+(none)
+```
+
+BODY:
+
+```
+(empty)
+```
+
+#### Response Format
+
+HEADERS:
+
+```
+(none)
+```
+
+BODY:
+
+```json
+{
+    "powerby": "TideBitSwap api 0.9.0",
+    "success": true,
+    "code": "00000000",
+    "message": "Pool Fee History",
+    "payload": [
+        {
+            "date": 1634227200000,
+            "value": "75.50"
+        },
+        {
+            "date": 1634313600000,
+            "value": "74.86"
+        }
+    ]
+}
+```
+
