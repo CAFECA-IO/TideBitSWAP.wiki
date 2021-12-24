@@ -35,7 +35,7 @@
 | Index         | Column Name   | Data Type     | Nullable      | Foreign Key   |
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
 | primary       | id            | INTEGER       | false         |               |
-|               | fileName      | VARCHAR (255) | false         |               |
+|               | file_name     | VARCHAR (255) | false         |               |
 |               | run_on        | datetime      | false         |               |
 
 ## overviewHistory
