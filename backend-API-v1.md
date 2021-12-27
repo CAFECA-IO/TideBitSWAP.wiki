@@ -438,7 +438,8 @@ BODY:
         "volume": {
             "value": "530631692",
             "value24hrBefore": "530631692"
-            "change": "+0.96"
+            "change": "+0.96",
+            "today": "2715"
         },
         "tvl": {
             "value": "915793368921",
@@ -585,7 +586,8 @@ BODY:
         },
         "volume": {
             "value": "0",
-            "change": "+0"
+            "change": "+0",
+            "today": "0"
         },
         "swap7Day": "10016.00177907508",
         "fee24": {
