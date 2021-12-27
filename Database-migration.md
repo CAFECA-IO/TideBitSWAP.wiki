@@ -34,6 +34,7 @@ exports.down = async (db, dataType) => {
 - async createTable(tableName: string, attributes: object)
 - async addColumn(tableName: string, columnName: string, attribute: object | string)
 - async renameTable(oriTableName: string, newTableName: string)
+- async renameColumn(tableName: string, oriColumnName: string, newColumnName: string)
 - async dropTable(tableName: string)
 
 ### execution
@@ -104,3 +105,16 @@ exports.down = async (db, dataType) => {
 }
 ```
 
+4. async renameColumn(tableName: string, oriColumnName: string, newColumnName: string)
+
+```js
+// 20211227105206-rename-forest-area-to-area_km2.js
+
+exports.up = async (db, dataType) => {
+  await db.renameColumn('forest', 'area', 'area_km2');
+}
+
+exports.down = async (db, dataType) => {
+  await db.renameColumn('forest', 'area_km2', 'area');
+}
+```
