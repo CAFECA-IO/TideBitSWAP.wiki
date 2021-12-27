@@ -43,6 +43,16 @@ It will execute when run
 npm start
 ```
 
+Whenever have new migration file in ```backend/database/migrations/```, console will print like this.
+```
+[Run migration] 20211224173100-add-todayVolume
+```
+
+If there is no new migration
+```
+[There is not have new migrations]
+```
+
 ## Example
 
 1. async createTable(tableName: string, attributes: object)
