@@ -83,7 +83,7 @@ exports.down = async (db, dataType) => {
 3. async renameTable(oriTableName: string, newTableName: string)
 
 ```js
-// 20211227104946-rename-garden-to-forest.js
+// 20211227105206-rename-garden-to-forest.js
 
 exports.up = async (db, dataType) => {
   await db.renameTable('garden', 'forest');
