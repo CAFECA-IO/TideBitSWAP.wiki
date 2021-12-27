@@ -20,8 +20,8 @@
 19. [Token TVL History](#19-token-tvl-history)
 20. [Pool TVL History](#20-pool-tvl-history)
 21. [Pool Fee History](#21-pool-fee-history)
-22. [Token Volume24hr](#22-token-volume24hr)
-23. [pool-volume24hr](#23-pool-volume24hr)
+22. [Token Volume24hr](#22-token-volume-24hr)
+23. [Pool Volume24hr](#23-pool-volume-24hr)
 
 ### 統一 Response 格式
 
