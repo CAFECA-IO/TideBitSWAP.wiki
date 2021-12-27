@@ -20,7 +20,8 @@
 19. [Token TVL History](#19-token-tvl-history)
 20. [Pool TVL History](#20-pool-tvl-history)
 21. [Pool Fee History](#21-pool-fee-history)
-
+22. [Token Volume24hr](#22-token-volume24hr)
+23. [pool-volume24hr](#23-pool-volume24hr)
 
 ### 統一 Response 格式
 
@@ -1249,6 +1250,105 @@ BODY:
     "success": true,
     "code": "00000000",
     "message": "Pool Fee History",
+    "payload": [
+        {
+            "date": 1634227200000,
+            "value": "75.50"
+        },
+        {
+            "date": 1634313600000,
+            "value": "74.86"
+        }
+    ]
+}
+```
+
+### 22. Token Volume 24hr
+
+
+```
+PATH: GET /api/v1/chainId/:chainId/explorer/tokenVolume24hr/:tokenAddress
+```
+
+#### Request Format
+
+HEADERS:
+
+```
+(none)
+```
+
+BODY:
+
+```
+(empty)
+```
+
+#### Response Format
+
+HEADERS:
+
+```
+(none)
+```
+
+BODY:
+
+```json
+{
+    "powerby": "TideBitSwap api 0.9.0",
+    "success": true,
+    "code": "00000000",
+    "message": "Token Volume 24hr",
+    "payload": [
+        {
+            "date": 1634227200000,
+            "value": "75.50"
+        },
+        {
+            "date": 1634313600000,
+            "value": "74.86"
+        }
+    ]
+}
+```
+
+### 23. Pool Volume 24hr
+
+```
+PATH: GET /api/v1/chainId/:chainId/explorer/poolVolume24hr/:poolContract
+```
+
+#### Request Format
+
+HEADERS:
+
+```
+(none)
+```
+
+BODY:
+
+```
+(empty)
+```
+
+#### Response Format
+
+HEADERS:
+
+```
+(none)
+```
+
+BODY:
+
+```json
+{
+    "powerby": "TideBitSwap api 0.9.0",
+    "success": true,
+    "code": "00000000",
+    "message": "Pool Volume 24hr",
     "payload": [
         {
             "date": 1634227200000,
