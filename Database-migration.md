@@ -36,6 +36,8 @@ exports.down = async (db, dataType) => {
 - async renameTable(oriTableName: string, newTableName: string)
 - async renameColumn(tableName: string, oriColumnName: string, newColumnName: string)
 - async dropTable(tableName: string)
+- async addIndex(tableName: string, attributes: array, options = object)
+- async dropIndex(indexName: string)
 
 ### execution
 
@@ -116,5 +118,25 @@ exports.up = async (db, dataType) => {
 
 exports.down = async (db, dataType) => {
   await db.renameColumn('forest', 'area_km2', 'area');
+}
+```
+
+5. async addIndex(tableName: string, attributes: array, options = object)
+
+```js
+// 20211228171606-forest-add-index.js
+
+exports.up = async (db, dataType) => {
+  await db.addIndex('forest', ['name','area_km2'], {
+    name: 'idx_forest_name_area_km2',
+    unique: true,
+  });
+
+  await db.addIndex('forest', ['area_km2'], {}); // default name `idx_${tableName}_${attributes.join(_)}`
+}
+
+exports.down = async (db, dataType) => {
+  await db.dropIndex('idx_forest_area_km2');
+  await db.dropIndex('idx_forest_name_area_km2');
 }
 ```
