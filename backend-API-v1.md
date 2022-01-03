@@ -1408,7 +1408,7 @@ BODY:
             "tokenContract": "0xb97fc2e31b5c9f6901a0daded776a05409feb3df",
             "totalStaked": "420090909090909091000",
             "APY": "0.57",
-            "endsIn": 18,
+            "end": "15659300",
             "projectSite": "530725760680039093730"
         }
     ]
