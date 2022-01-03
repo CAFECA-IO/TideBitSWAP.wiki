@@ -23,6 +23,7 @@
 22. [Token Volume24hr](#22-token-volume-24hr)
 23. [Pool Volume24hr](#23-pool-volume-24hr)
 24. [Stake List](#24-stake-list)
+25. [Stake End List](#25-stake-end-list)
 
 ### 統一 Response 格式
 
@@ -1399,6 +1400,59 @@ BODY:
   "success": true,
   "code": "00000000",
   "message": "Stake List",
+  "payload": [
+        {
+            "id": "3-0x63D11c6d79D7FB7cf611b0B142e057a00D7D19E7",
+            "chainId": "3",
+            "contract": "0x63D11c6d79D7FB7cf611b0B142e057a00D7D19E7",
+            "index": "203",
+            "tokenContract": "0xb97fc2e31b5c9f6901a0daded776a05409feb3df",
+            "totalStaked": "420090909090909091000",
+            "APY": "0.57",
+            "end": "15659300",
+            "endsIn": "2345",
+            "projectSite": "530725760680039093730"
+        }
+    ]
+}
+```
+
+### 25. Stake End List
+
+```
+PATH: GET /api/v1/chainId/{chainId}/explorer/stakeList/end
+```
+
+#### Request Format
+
+HEADERS:
+
+```
+(none)
+```
+
+BODY:
+
+```
+(empty)
+```
+
+#### Response Format
+
+HEADERS:
+
+```
+(none)
+```
+
+BODY:
+
+```json
+{
+  "powerby": "TideWallet API v1.0.0",
+  "success": true,
+  "code": "00000000",
+  "message": "Stake End List",
   "payload": [
         {
             "id": "3-0x63D11c6d79D7FB7cf611b0B142e057a00D7D19E7",
