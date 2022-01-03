@@ -1366,7 +1366,7 @@ BODY:
 ### 24. Stake List
 
 ```
-PATH: GET /api/v1/chainId/{chainId}/explorer/stakeList
+PATH: GET /api/v1/chainId/{chainId}/explorer/stakeList?from=203&limit=20
 ```
 
 #### Request Format
@@ -1401,30 +1401,30 @@ BODY:
     "message": "Stake List",
     "payload": [
         {
-            id: `${chainId}-0x63D11c6d79D7FB7cf611b0B142e057a00D7D19E7`,
-            chainId,
-            contract: '0x63D11c6d79D7FB7cf611b0B142e057a00D7D19E7',
-            index: '203',
-            tokenContract: '0xb97fc2e31b5c9f6901a0daded776a05409feb3df',
-            totalStaked: '420090909090909091000',
-            APY: '0.57',
-            end: '15659300',
-            endsIn: '2345',
-            projectSite: 'https://swap.tidebit.network/',
-            isLive: true,
+            "id": "3-0x63D11c6d79D7FB7cf611b0B142e057a00D7D19E7",
+            "chainId": "3",
+            "contract": "0x63D11c6d79D7FB7cf611b0B142e057a00D7D19E7",
+            "index": "203",
+            "tokenContract": "0xb97fc2e31b5c9f6901a0daded776a05409feb3df",
+            "totalStaked": "420090909090909091000",
+            "APY": "0.57",
+            "end": "15659300",
+            "endsIn": "2345",
+            "projectSite": "https://swap.tidebit.network/",
+            "isLive": true,
         },
         {
-            id: `${chainId}-0x73feaa1eE314F8c655E354234017bE2193C9E24E`,
-            chainId,
-            contract: '0x73feaa1eE314F8c655E354234017bE2193C9E24E',
-            index: '198',
-            tokenContract: '0xb97fc2e31b5c9f6901a0daded776a05409feb3df',
-            totalStaked: '420090909090909091000',
-            APY: '0.57',
-            end: '11659300',
-            endsIn: '0',
-            projectSite: 'https://swap.tidebit.network/',
-            isLive: false,
+            "id": "3-0x73feaa1eE314F8c655E354234017bE2193C9E24E",
+            "chainId": "3",
+            "contract": "0x73feaa1eE314F8c655E354234017bE2193C9E24E",
+            "index": "198",
+            "tokenContract": "0xb97fc2e31b5c9f6901a0daded776a05409feb3df",
+            "totalStaked": "420090909090909091000",
+            "APY": "0.57",
+            "end": "11659300",
+            "endsIn": "0",
+            "projectSite": "https://swap.tidebit.network/",
+            "isLive": false,
         }
     ]
 }
