@@ -174,7 +174,10 @@
 |               | stakedToken       | TEXT          | false         |                |
 |               | rewardPerBlock    | TEXT          | false         |                |
 |               | totalStaked       | TEXT          | false         |                |
+|               | hasUserLimit      | BOOLEAN       | false         |                |
+|               | poolLimitPerUser  | TEXT          | false         |                |
 |               | APY               | TEXT          | false         |                |
+|               | start             | TEXT          | false         |                |
 |               | end               | TEXT          | false         |                |
 |               | projectSite       | TEXT          | false         |                |
 
