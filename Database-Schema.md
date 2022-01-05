@@ -114,6 +114,7 @@
 |               | totalSupply       | TEXT          | false         |               |
 |               | priceToEth        | TEXT          | true          |               |
 |               | timestamp         | INTEGER       | false         |               |
+|               | icon              | TEXT          | false         |               |
 
 ## token_detail_history
 | Index         | Column Name       | Data Type     | Nullable      | Foreign Key    |
@@ -160,6 +161,22 @@
 |               | token1AmountOut   | TEXT          | true          |                |
 |               | share             | TEXT          | true          |                |
 |               | timestamp         | INTEGER       | false         |                |
+
+## stake
+| Index         | Column Name       | Data Type     | Nullable      | Foreign Key    |
+| ------------- | ----------------- | ------------- | ------------- | -------------- |
+| primary       | id                | TEXT          | false         |                |
+|               | chainId           | TEXT          | false         |                |
+|               | contract          | TEXT          | false         |                |
+|               | factoryContract   | TEXT          | false         |                |
+|               | factoryIndex      | INTEGER       | false         |                |
+|               | rewardToken       | TEXT          | false         |                |
+|               | stakedToken       | TEXT          | false         |                |
+|               | rewardPerBlock    | TEXT          | false         |                |
+|               | totalStaked       | TEXT          | false         |                |
+|               | APY               | TEXT          | false         |                |
+|               | end               | TEXT          | false         |                |
+|               | projectSite       | TEXT          | false         |                |
 
 # History
 - v1.0.0 2021-12-21
