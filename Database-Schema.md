@@ -163,24 +163,24 @@
 |               | timestamp         | INTEGER       | false         |                |
 
 ## stake
-| Index         | Column Name       | Data Type     | Nullable      | Foreign Key    |
-| ------------- | ----------------- | ------------- | ------------- | -------------- |
-| primary       | id                | TEXT          | false         |                |
-|               | chainId           | TEXT          | false         |                |
-|               | contract          | TEXT          | false         |                |
-|               | factoryContract   | TEXT          | false         |                |
-|               | factoryIndex      | INTEGER       | false         |                |
-|               | rewardToken       | TEXT          | false         |                |
-|               | stakedToken       | TEXT          | false         |                |
-|               | rewardPerBlock    | TEXT          | false         |                |
-|               | totalStaked       | TEXT          | false         |                |
-|               | hasUserLimit      | BOOLEAN       | false         |                |
-|               | poolLimitPerUser  | TEXT          | false         |                |
-|               | APY               | TEXT          | false         |                |
-|               | start             | TEXT          | false         |                |
-|               | end               | TEXT          | false         |                |
-|               | projectSite       | TEXT          | false         |                |
-|               | state             | INTEGER       | false         |                |
+| Index         | Column Name       | Data Type     | Nullable      | Foreign Key    | Description  |
+| ------------- | ----------------- | ------------- | ------------- | -------------- | ------------ |
+| primary       | id                | TEXT          | false         |                |              |
+|               | chainId           | TEXT          | false         |                |              |
+|               | contract          | TEXT          | false         |                |              |
+|               | factoryContract   | TEXT          | false         |                |              |
+|               | factoryIndex      | INTEGER       | false         |                |              |
+|               | rewardToken       | TEXT          | false         |                |              |
+|               | stakedToken       | TEXT          | false         |                |              |
+|               | rewardPerBlock    | TEXT          | false         |                |              |
+|               | totalStaked       | TEXT          | false         |                |              |
+|               | hasUserLimit      | BOOLEAN       | false         |                |              |
+|               | poolLimitPerUser  | TEXT          | false         |                |              |
+|               | APY               | TEXT          | false         |                |              |
+|               | start             | TEXT          | false         |                |              |
+|               | end               | TEXT          | false         |                |              |
+|               | projectSite       | TEXT          | false         |                |              |
+|               | state             | INTEGER       | false         |                | 0: isLive, 1: isFinished but staked token != 0, 2: isFinished and staked token == 0 |
 
 # History
 - v1.0.0 2021-12-21
