@@ -170,8 +170,8 @@
 |               | contract          | TEXT          | false         |                |              |
 |               | factoryContract   | TEXT          | false         |                |              |
 |               | factoryIndex      | INTEGER       | false         |                |              |
-|               | rewardToken       | TEXT          | false         |                |              |
-|               | stakedToken       | TEXT          | false         |                |              |
+|               | rewardToken       | TEXT          | false         | token.contract |              |
+|               | stakedToken       | TEXT          | false         | token.contract |              |
 |               | rewardPerBlock    | TEXT          | false         |                |              |
 |               | totalStaked       | TEXT          | false         |                |              |
 |               | hasUserLimit      | BOOLEAN       | false         |                |              |
