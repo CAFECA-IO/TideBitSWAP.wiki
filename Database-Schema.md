@@ -180,6 +180,7 @@
 |               | start             | TEXT          | false         |                |
 |               | end               | TEXT          | false         |                |
 |               | projectSite       | TEXT          | false         |                |
+|               | state             | INTEGER       | false         |                |
 
 # History
 - v1.0.0 2021-12-21
